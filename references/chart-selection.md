@@ -86,6 +86,7 @@ lines（same subject 前后 / paired design）。
 **坑**：stacked 超过 5 段就该考虑 heatmap；grouped 超过 4 组每组超过 4 柱就爆炸。
 
 ### 12. Scatter with density / hex / regression
+**禁止**：每个点同时带横向和纵向误差棒的十字散点图（x-y error bars / uncertainty crosses），包括分面图和权衡图；除非用户明确要求这种具体图形。比较多个方法时改用按指标分面的单轴 dot-and-interval / forest plot，或紧凑热图、表格；重点是双变量关系时使用不带十字误差棒的散点图，并在独立区间面板或表格中报告两变量的不确定性。保留区间含义，不得悄悄省略。
 **何时用**：两连续变量关系。n < 500 → scatter with alpha；n < 5000 →
 scatter + marginal hist；n > 5000 → hexbin / 2D density。
 **坑**：R² 直接标图角，趋势线用虚线不要用实线（避免误认为 y=x）。

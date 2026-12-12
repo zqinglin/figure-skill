@@ -29,6 +29,12 @@ Three things live here:
 
 ## The hard rules (do these every time)
 
+### Prohibited: cross-shaped two-axis error-bar plots
+
+Do not produce a scatter plot with both horizontal and vertical error bars on each point (also called cross-errorbar, x-y error bars, or uncertainty crosses), including small multiples and trade-off plots. Do not use error ellipses as a cosmetic substitute. This ban applies even when both variables have confidence intervals. An explicit user request for that exact chart takes precedence.
+
+For comparisons across methods, use aligned dot-and-interval or forest plots, one metric per panel, with intervals on only one axis; a compact heatmap or table can show multiple metrics. If the main finding is a relationship between two variables, use a clean scatter plot without cross-shaped error bars and report uncertainty separately, for example in aligned interval panels or a table. Preserve the original estimates and interval definitions; do not silently drop uncertainty. Avoid crowded labels, repeated legends, and empty plotting space.
+
 These are non-negotiable; they are what separates a top-journal figure from a
 default-matplotlib one.
 
