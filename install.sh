@@ -24,6 +24,7 @@ for base in "${targets[@]}"; do
   mkdir -p "$base"
   rm -rf "$dest"
   mkdir -p "$dest/references"
+  cp "$SRC_DIR/LICENSE"                     "$dest/"
   cp "$SRC_DIR/SKILL.md"                    "$dest/"
   cp "$SRC_DIR/figure_style.py"            "$dest/"
   cp "$SRC_DIR/references/palettes.md"     "$dest/references/"

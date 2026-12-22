@@ -1,5 +1,7 @@
 # figure-skill
 
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
 ![figure-skill](references/examples/hero.png)
 
 A Claude skill (and a standalone matplotlib toolkit) for making
