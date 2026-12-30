@@ -29,6 +29,8 @@ Three things live here:
 
 ## The hard rules (do these every time)
 
+**Do not draw line plots with only two data points per line.** When intermediate observations are available, include all of them. Never omit intermediate points and connect only the endpoints.
+
 ### Prohibited: cross-shaped two-axis error-bar plots
 
 Do not produce a scatter plot with both horizontal and vertical error bars on each point (also called cross-errorbar, x-y error bars, or uncertainty crosses), including small multiples and trade-off plots. Do not use error ellipses as a cosmetic substitute. This ban applies even when both variables have confidence intervals. An explicit user request for that exact chart takes precedence.
